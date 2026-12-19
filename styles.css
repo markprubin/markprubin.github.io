@@ -1429,7 +1429,7 @@ img {
     }
 
     .portfolio-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
     }
 
@@ -1459,7 +1459,13 @@ img {
 
     .card-badge {
         font-size: 0.55rem;
-        padding: 0.2rem 0.5rem;
+        padding: 0.2rem 0.35rem;
+        letter-spacing: 0.4px;
+        white-space: normal;
+    }
+
+    .card-badge.ccl-badge {
+        gap: 0.25rem;
     }
 
     .about-links {

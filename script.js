@@ -15,7 +15,7 @@ const projects = [
         image: "assets/project-9-restoring-ocean.png",
         url: "projects/project-9.html",
         type: "creative",
-        credit: { logo: "assets/ASU_School_of_Ocean_Futures_1_Vert_RGB_MaroonGold_150ppi.webp", text: "Made for ASU School of Ocean Futures" }
+        credit: { logo: "assets/ASU_School_of_Ocean_Futures_1_Vert_RGB_MaroonGold_150ppi.webp", text: "Coursework for ASU School of Ocean Futures" }
     },
     {
         title: "Short-Lived but Brutal",
