@@ -761,6 +761,23 @@ img {
     display: block;
 }
 
+.project-figure {
+    margin: 1.25rem 0 0;
+}
+
+.project-figure img {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.project-figure figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
 .timeline-carousel {
     position: relative;
     overflow: hidden;

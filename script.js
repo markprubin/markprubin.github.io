@@ -1,5 +1,14 @@
 const projects = [
     {
+        title: "Niue Coastal & Marine Stewardship Plan",
+        category: "Marine Management",
+        description: "A preliminary management plan for the nearshore reef fishery of Niue, a South Pacific nation of 1,681 people that turned its entire ocean into a marine park. Combines original maps, an ecosystem model, and recommendations for community-led stewardship.",
+        image: "assets/project-10-card.jpg",
+        url: "projects/project-10.html",
+        type: "policy",
+        credit: { logo: "assets/ASU_School_of_Ocean_Futures_1_Vert_RGB_MaroonGold_150ppi.webp", text: "Coursework for ASU School of Ocean Futures" }
+    },
+    {
         title: "Restoring Society's Relationship with the Ocean",
         category: "Ocean Policy",
         description: "An infographic unpacking UN Ocean Decade Challenge 10 — why nine of the ten Challenges ask what we should do to the ocean, and the tenth asks what has to change in us. Covers the behavioral barriers, the four drivers that can shift them, and where the gaps remain.",
@@ -81,7 +90,8 @@ const FILTERS = [
     { key: "all", label: "All Work" },
     { key: "tableau", label: "Tableau Data Viz" },
     { key: "data-design", label: "Data & Design" },
-    { key: "creative", label: "Creative Design" }
+    { key: "creative", label: "Creative Design" },
+    { key: "policy", label: "Policy & Research" }
 ];
 
 const grid = document.getElementById('portfolio-grid');
